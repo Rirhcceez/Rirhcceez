@@ -11,6 +11,8 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/🏆_Winner-PSU_Low_Carbon_Challenge_2026-b45309?style=for-the-badge" alt="Winner, PSU Low Carbon Challenge 2026" />
+  <br />
   <a href="https://rirhcceez.github.io"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/patcharapon-srisuwan-241243342/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:rirhcceez@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -21,7 +23,7 @@
 
 ## 👨‍💻 About me
 
-I'm a third-year **Computer Engineering and Digital Technology (CEDT)** student at **Chulalongkorn University** who combines **business analysis, data analysis and hands-on software development**. I analyzed national card-payment data at the **Bank of Thailand**, gathered client requirements and built Tableau dashboards at **The Red Carbon**, and I run an **online motorcycle parts store** backed by an order-management system I built myself.
+I'm a third-year **Computer Engineering and Digital Technology (CEDT)** student at **Chulalongkorn University** who combines **business analysis, data analysis and hands-on software development**. I analyzed national card-payment data at the **Bank of Thailand**, gathered client requirements and built Tableau dashboards at **The Red Carbon**, and I run an **online motorcycle parts store** backed by an order-management system I built myself. My team also **won first place at the PSU Low Carbon Challenge 2026** with LoopLard.
 
 ```yaml
 name: Patcharapon Srisuwan
@@ -30,6 +32,8 @@ experience:
   - Data Analyst Intern @ Bank of Thailand (2026)
   - Business Analyst Intern @ The Red Carbon (2025)
   - Owner, online motorcycle parts store on Shopee, Lazada and TikTok Shop (2024 – present)
+awards:
+  - 1st place, PSU Low Carbon Challenge 2026 (LoopLard)
 currently_building: Cocoa Supply Chain Databank, a LINE OA AI chatbot for cocoa farmers (senior capstone)
 ```
 
@@ -82,26 +86,26 @@ currently_building: Cocoa Supply Chain Databank, a LINE OA AI chatbot for cocoa 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4>🏆 LoopLard <img src="https://img.shields.io/badge/Winner-PSU_Low_Carbon_Challenge_2026-b45309?style=flat-square" alt="Winner, PSU Low Carbon Challenge 2026" align="right" /></h4>
+      <p><b>1st place, PSU Low Carbon Challenge 2026.</b> A LINE OA points system that gets fresh-market vendors to sort scraps for an in-market biogas digester, so restaurants cook with biogas instead of LPG. About 40 tCO₂e saved a year for a 185 kg/day market (model estimate).</p>
+      <p><code>Business Model</code> <code>Carbon Accounting</code> <code>LINE OA</code> <code>Pitching</code></p>
+    </td>
+    <td width="50%" valign="top">
       <h4>⚙️ MTMS <img src="https://img.shields.io/badge/Private_repo-6e7681?style=flat-square&logo=github&logoColor=white" alt="Private repo" align="right" /></h4>
       <p>The in-house system behind my online motorcycle parts store. It merges orders from Shopee, Lazada and TikTok Shop into daily order and shipping reports, and handles pricing, quotations and SKUs.</p>
       <p><code>FastAPI</code> <code>PostgreSQL</code> <code>React</code> <code>pandas</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>🍫 Cocoa Supply Chain Databank</h4>
       <p>Senior capstone. A LINE OA AI chatbot so cocoa farmers can submit supply-chain data by chat. I also manage the backlog, data and CI/CD across the team's services.</p>
       <p><code>FastAPI</code> <code>LiteLLM</code> <code>LINE OA</code> <code>CI/CD</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4>📊 <a href="https://github.com/Rirhcceez/Sales-Visualization">E-commerce Sales Analysis</a></h4>
       <p>Market basket analysis and SKU trend tracking on my store's Lazada and TikTok Shop sales data, to find product bundles and shifts in demand.</p>
       <p><code>Python</code> <code>pandas</code> <code>Streamlit</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🌧️ Bangkok Flood Risk Forecasting</h4>
-      <p>Three years of Traffy Fondue complaints analyzed for seasonal flood peaks and resolution times, mapped by subdistrict for the team's Streamlit dashboard.</p>
-      <p><code>Jupyter</code> <code>GeoPandas</code> <code>Folium</code></p>
     </td>
   </tr>
 </table>
